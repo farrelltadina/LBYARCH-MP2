@@ -17,6 +17,3 @@ Further, below is a screenshot of running **Benchmark Mode**:
 ![alt text](image-1.png)
 
 Each of the sizes of `Y` is ran 30 times, and averaged out in both **milliseconds (ms)** and **microseconds (us)**. Additionally, based on the correctness check, all of the randomized inputs have been successfully calculated its correct accelerations (based on the helper function in `cfile.c`).
-
-
-
